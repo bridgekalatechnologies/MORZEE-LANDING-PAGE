@@ -1,0 +1,4 @@
+project_id = "xvceqdbrxvibqyuilqva"
+
+[functions.sync-to-sheets]
+verify_jwt = false
